@@ -51,7 +51,7 @@ export default function MembersScreen() {
 
   const shareInvite = () => {
     if (!family) return;
-    Share.share({ message: `Join our family on FamilyFlow. Invite code: ${family.inviteCode}` });
+    Share.share({ message: `Join our family on FamilyFlow. Get the app: https://apps.apple.com/app/id6782290282 Then enter this invite code: ${family.inviteCode}` });
   };
 
   const confirmDeleteAccount = () => {
