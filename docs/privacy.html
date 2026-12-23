@@ -16,10 +16,11 @@
 </head>
 <body>
   <h1>FamilyFlow — Privacy Policy</h1>
-  <p class="meta">Last updated: 19 June 2026</p>
+  <p class="meta">Last updated: 23 December 2026</p>
 
   <p>FamilyFlow ("the app", "we") helps families share and balance household chores.
-  This policy explains what we collect, why, and your choices. We aim to collect as
+  This policy covers the app and our website, including the household quiz. It explains
+  what we collect, why, and your choices. We aim to collect as
   little as possible.</p>
 
   <h2>Who we are</h2>
@@ -37,28 +38,57 @@
       game results, and the appreciation ("thank-you") you send within your family.</li>
     <li><strong>Technical data</strong> — standard request information (such as
       timestamps) handled by our backend provider to operate and secure the service.</li>
+    <li><strong>Usage data (app version 1.1.1 and later)</strong> — when certain things
+      happen in the app, such as creating or joining a family, adding or completing a
+      chore, adding a member, playing a game or sending a thank-you. We record the type of
+      event and details such as how often a chore repeats, but not chore names, family
+      names or messages. It comes with basic device information (such as device model,
+      operating system, app version, language and time zone) and your IP address, which can
+      be used to estimate your country or city. It is linked to your account ID.</li>
   </ul>
-  <p>We do <strong>not</strong> collect location, contacts, photos, advertising
-  identifiers, or device sensor data, and we do not use third-party advertising or
-  analytics trackers.</p>
+  <p>We do <strong>not</strong> collect precise location, contacts, photos, advertising
+  identifiers, or device sensor data. We do not use advertising trackers or follow you
+  across other companies' apps and websites.</p>
+
+  <h2>The website and quiz</h2>
+  <ul>
+    <li><strong>Your quiz answers are not sent to us.</strong> They stay in your browser.
+      If you choose to share a link with your partner, your answers are inside that link,
+      so anyone who has the link can read them.</li>
+    <li><strong>We count how the quiz is used</strong>: visits, quizzes started and
+      finished, taps on the share button and taps on the App Store link. We also record
+      which ad or link brought you, if the address you followed says so.</li>
+    <li>These counts use a random ID that is discarded when you close or reload the page.
+      They use no cookies, are not linked to a FamilyFlow account and never include your
+      answers or results. As with any website, your IP address is sent when your browser
+      makes the request.</li>
+    <li>We do not count visits from browsers that send a Do Not Track or Global Privacy
+      Control signal.</li>
+    <li>The site is hosted on GitHub Pages. GitHub may log visitors' IP addresses for
+      security.</li>
+  </ul>
 
   <h2>How your data is used</h2>
   <ul>
     <li>To provide the app: store your family's chores and sync them in real time
       across the devices of people in your family.</li>
     <li>To authenticate you and keep your family's data private to your family.</li>
+    <li>To understand which features are used and whether people keep using the app and
+      quiz, so we can improve them.</li>
     <li>We do <strong>not</strong> sell your data or use it for advertising.</li>
   </ul>
 
   <h2>Where your data is stored</h2>
-  <p>Your data is stored on <strong>Supabase</strong> (a hosted PostgreSQL platform),
+  <p>Your account and family content are stored on <strong>Supabase</strong> (a hosted PostgreSQL platform),
   in the European Union (Ireland) region. Access is restricted by row-level security so
   that each family can only read and write its own data.</p>
+  <p>Usage data and quiz counts are processed by <strong>PostHog</strong>, an analytics
+  provider, on its European Union servers.</p>
 
   <h2>Sharing</h2>
   <p>Your family content is visible to other members of your family (anyone who has
-  joined using your invite code). We share data with our infrastructure provider
-  (Supabase) solely to run the service. We may disclose data if required by law.</p>
+  joined using your invite code). We share data with our service providers:
+  Supabase to run the app, and PostHog to measure how the app and quiz are used. We may disclose data if required by law.</p>
 
   <h2>Family members without their own account</h2>
   <p>You can add members (for example, children) who do not have a login. Only their
@@ -71,13 +101,14 @@
       <em>Delete account</em>. This removes your account and your member profile; if
       you are the last member of a family, that family and its data are deleted too.</li>
     <li>You can edit or remove members, chores, and other content directly in the app.</li>
-    <li>To request access to, correction of, or deletion of your data, email us at the
-      address above.</li>
+    <li>To object to usage data being collected, or to request access to, correction of,
+      or deletion of your data, email us at the address above.</li>
   </ul>
 
   <h2>Data retention</h2>
   <p>We keep your data while your account is active. When you delete your account, the
-  associated data described above is removed from our active database.</p>
+  account and family content described above is removed from our active database. Usage
+  data held by PostHog is not removed automatically. Email us and we will delete it.</p>
 
   <h2>Children</h2>
   <p>FamilyFlow is intended for use by adults managing a household. Accounts (with email
