@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How is the load really shared in your home? | FamilyFlow</title>
 <meta name="description" content="A free two-minute quiz for couples. Answer separately, compare, and see who does the chores and who remembers them.">
-<link rel="canonical" href="https://joeblair.github.io/familyflow/">
+<link rel="canonical" href="https://familyflow.prova.one/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="How is the load really shared in your home?">
 <meta property="og:description" content="A free two-minute quiz for couples. Answer separately, then compare.">
-<meta property="og:url" content="https://joeblair.github.io/familyflow/">
-<meta property="og:image" content="https://joeblair.github.io/familyflow/share.png">
+<meta property="og:url" content="https://familyflow.prova.one/">
+<meta property="og:image" content="https://familyflow.prova.one/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6782290282">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22202 202 620 620%22%3E%3Cg fill=%22none%22 stroke-width=%2226%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M512 700C492 714.4 460 737 408 737C312.5 737 236 659.7 236 564C236 478.6 295.3 407 364 407C426.3 407 477.1 472.1 459 536.7%22 stroke=%22%232F4746%22 /%3E%3Cpath d=%22M512 700C532 714.4 564 737 616 737C711.5 737 788 659.7 788 564C788 478.6 728.7 407 660 407C597.7 407 546.9 472.1 565 536.7%22 stroke=%22%23C67C5C%22 /%3E%3Cpath d=%22M512 700C495.3 679.6 455 633.5 455 570C455 561.8 455.5 549.2 459 536.7C464.7 516.2 478.6 496 512 496C545.4 496 559.3 516.2 565 536.7C568.5 549.2 569 561.8 569 570C569 633.5 528.7 679.6 512 700Z%22 stroke=%22%23C39A64%22 /%3E%3C/g%3E%3Ccircle cx=%22364%22 cy=%22322%22 r=%2248%22 fill=%22%232F4746%22/%3E%3Ccircle cx=%22660%22 cy=%22322%22 r=%2248%22 fill=%22%23C67C5C%22/%3E%3Ccircle cx=%22512%22 cy=%22419%22 r=%2240%22 fill=%22%23C39A64%22/%3E%3C/svg%3E">
@@ -154,7 +154,7 @@ document.querySelectorAll("[data-app]").forEach(function(a){a.href=APP_URL});
 // ID lasts until the page closes. NEVER send answers, results or location.hash:
 // shared links carry people's answers in the hash.
 var count=(function(){
- var live=location.hostname==="joeblair.github.io"&&!navigator.globalPrivacyControl&&navigator.doNotTrack!=="1";
+ var live=/^(joeblair\.github\.io|familyflow\.prova\.one)$/.test(location.hostname)&&!navigator.globalPrivacyControl&&navigator.doNotTrack!=="1";
  var id="quiz-"+Date.now().toString(36)+Math.random().toString(36).slice(2,12),q=new URLSearchParams(location.search);
  function tag(k){return (q.get(k)||"").replace(/[^\w.-]/g,"").slice(0,40)||null}
  var from={utm_source:tag("utm_source"),utm_campaign:tag("utm_campaign"),utm_content:tag("utm_content")};
