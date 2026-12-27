@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>FamilyFlow — Privacy Policy</h1>
-  <p class="meta">Last updated: 23 December 2026</p>
+  <p class="meta">Last updated: 26 December 2026</p>
 
   <p>FamilyFlow ("the app", "we") helps families share and balance household chores.
   This policy covers the app and our website, including the household quiz. It explains
@@ -29,12 +29,14 @@
 
   <h2>What we collect</h2>
   <ul>
-    <li><strong>Account details</strong> — your email address and a password, used to
+    <li><strong>Account details</strong> — your email address and a password, or, if you use
+      Apple or Google to sign in, the email address, name and (Google only) profile picture link they share with
+      us, used to
       sign you in. Passwords are stored in hashed form by our authentication provider;
       we never see them in plain text.</li>
     <li><strong>Family content</strong> — the family name and invite code, member
       profiles (name, colour, emoji), the chores you create and schedule, who they're
-      assigned to and when they're completed, your self-reported paid-work percentage,
+      assigned to, a history of which were completed, when and by whom, your self-reported paid-work percentage,
       game results, and the appreciation ("thank-you") you send within your family.</li>
     <li><strong>Technical data</strong> — standard request information (such as
       timestamps) handled by our backend provider to operate and secure the service.</li>
@@ -82,13 +84,15 @@
   <p>Your account and family content are stored on <strong>Supabase</strong> (a hosted PostgreSQL platform),
   in the European Union (Ireland) region. Access is restricted by row-level security so
   that each family can only read and write its own data.</p>
+  <p>Sign-in emails, such as password reset codes, are sent by <strong>Resend</strong>, which
+  receives your email address and the content of that email.</p>
   <p>Usage data and quiz counts are processed by <strong>PostHog</strong>, an analytics
   provider, on its European Union servers.</p>
 
   <h2>Sharing</h2>
   <p>Your family content is visible to other members of your family (anyone who has
   joined using your invite code). We share data with our service providers:
-  Supabase to run the app, and PostHog to measure how the app and quiz are used. We may disclose data if required by law.</p>
+  Supabase to run the app, Resend to send sign-in emails, and PostHog to measure how the app and quiz are used. We may disclose data if required by law.</p>
 
   <h2>Family members without their own account</h2>
   <p>You can add members (for example, children) who do not have a login. Only their
